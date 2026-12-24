@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support — Tomi</title>
+<style>
+  :root{ --bg:#FAF4ED; --card:#FFFDFA; --text:#1D2B28; --muted:#46554F; --accent:#1F6046; --border:#ECE5DA; --on:#FFFFFF; }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#141A18; --card:#1C2421; --text:#EEF2EE; --muted:#B7C2BB; --accent:#8FCFAE; --border:#2B3632; --on:#10231A; }
+  }
+  *{box-sizing:border-box}
+  body{ margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.6; }
+  .wrap{max-width:760px; margin:0 auto; padding:40px 20px 72px;}
+  header{display:flex; align-items:center; gap:12px; margin-bottom:8px;}
+  .logo{width:40px; height:40px; border-radius:12px; background:var(--accent); color:var(--on); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:1.25rem; flex:none;}
+  h1{font-size:1.45rem; margin:30px 0 8px;}
+  h2{font-size:1.1rem; margin:26px 0 8px;}
+  p,li{color:var(--muted); font-size:1rem;}
+  li{margin:4px 0;}
+  strong{color:var(--text);}
+  .updated{color:var(--muted); font-size:0.88rem; margin-top:2px;}
+  .card{background:var(--card); border:1px solid var(--border); border-radius:16px; padding:16px 18px; margin:18px 0;}
+  .pill{display:inline-block; background:var(--bg); border:1px solid var(--border); border-radius:999px; padding:4px 12px; font-size:0.85rem; color:var(--muted); margin:3px 6px 3px 0;}
+  a{color:var(--accent);}
+  .langs{font-size:0.9rem; margin-bottom:22px; color:var(--muted);}
+  .langs a{color:var(--muted); margin-right:4px; text-decoration:none; padding:6px 2px;}
+  .langs a.active{color:var(--accent); font-weight:700;}
+  nav.more{margin-top:40px; padding-top:18px; border-top:1px solid var(--border); display:flex; flex-wrap:wrap; gap:10px;}
+  a.btn{display:inline-block; padding:10px 18px; border-radius:999px; border:1px solid var(--border); background:var(--card); color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem;}
+  a.btn:hover{border-color:var(--accent); color:var(--accent);}
+  footer{margin-top:22px; font-size:0.85rem; color:var(--muted);}
+  .home{text-align:center; max-width:460px; padding-top:72px;}
+  .home .logo{width:76px; height:76px; border-radius:22px; font-size:2.2rem; margin:0 auto 18px;}
+  .home h1{font-size:1.7rem; margin:0 0 8px;}
+  .home nav.more{justify-content:center; border-top:0; padding-top:0; margin-top:26px;}
+  .home .langs{margin:22px 0 0;}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="logo" aria-hidden="true">T</div>
+<div><strong>Tomi</strong><div class="updated">Support — Last updated: December 23, 2026</div></div>
+</header>
+<div class="langs"><a href="support.html">PT</a> · <a class="active" href="support-en.html">EN</a></div>
+<div class="card"><strong>Contact us:</strong> <a href="mailto:lima.angelica@outlook.com">lima.angelica@outlook.com</a></div>
+<p>The app's interface is in Brazilian Portuguese; button names below are written as they appear in the app.</p>
+
+<h2>A reminder did not appear</h2>
+<p>Open Tomi's settings (“Ajustes”) and look at “Lembretes do iPhone”. If it says “Desligados”, tap “Abrir” and turn notifications on. With the phone silenced, the reminder appears but makes no sound.</p>
+
+<h2>I recorded something by mistake</h2>
+<p>Open “Histórico”, tap the line and correct it.</p>
+
+<!-- ICLOUD:start -->
+<h2>I changed iPhones</h2>
+<p>With iCloud on in both the old and the new phone, Tomi brings everything back by itself when opened. Then check the times and turn the reminders on.</p>
+<!-- ICLOUD:end -->
+
+<h2>Subscription</h2>
+<ul>
+<li><strong>See the charge date or cancel:</strong> iPhone Settings, tap your name, Subscriptions.</li>
+<li><strong>I subscribed and Tomi asks again:</strong> tap “Restaurar compras”, with the iPhone signed in to the same Apple Account used for the purchase.</li>
+<li><strong>Refund:</strong> requested from Apple, at reportaproblem.apple.com.</li>
+<li><strong>Without a subscription:</strong> Tomi is closed and the reminders stop. Your medicines, history and prescriptions stay saved and come back when you subscribe again.</li>
+</ul>
+
+<h2>Delete my data</h2>
+<p>See the steps in <a href="delete-en.html">Delete my data</a>.</p>
+
+<h2>Important</h2>
+<p>Tomi does not replace a doctor or pharmacist. In an emergency, call your local emergency number (<strong>192</strong> in Brazil).</p>
+<nav class="more"><a class="btn" href="index-en.html">Home</a><a class="btn" href="privacy-en.html">Privacy</a><a class="btn" href="terms-en.html">Terms of use</a><a class="btn" href="delete-en.html">Delete my data</a></nav>
+<footer>© 2026 Angelica Lima · <a href="mailto:lima.angelica@outlook.com">lima.angelica@outlook.com</a></footer>
+</div>
+</body>
+</html>

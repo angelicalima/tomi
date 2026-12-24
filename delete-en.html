@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delete my data — Tomi</title>
+<style>
+  :root{ --bg:#FAF4ED; --card:#FFFDFA; --text:#1D2B28; --muted:#46554F; --accent:#1F6046; --border:#ECE5DA; --on:#FFFFFF; }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#141A18; --card:#1C2421; --text:#EEF2EE; --muted:#B7C2BB; --accent:#8FCFAE; --border:#2B3632; --on:#10231A; }
+  }
+  *{box-sizing:border-box}
+  body{ margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.6; }
+  .wrap{max-width:760px; margin:0 auto; padding:40px 20px 72px;}
+  header{display:flex; align-items:center; gap:12px; margin-bottom:8px;}
+  .logo{width:40px; height:40px; border-radius:12px; background:var(--accent); color:var(--on); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:1.25rem; flex:none;}
+  h1{font-size:1.45rem; margin:30px 0 8px;}
+  h2{font-size:1.1rem; margin:26px 0 8px;}
+  p,li{color:var(--muted); font-size:1rem;}
+  li{margin:4px 0;}
+  strong{color:var(--text);}
+  .updated{color:var(--muted); font-size:0.88rem; margin-top:2px;}
+  .card{background:var(--card); border:1px solid var(--border); border-radius:16px; padding:16px 18px; margin:18px 0;}
+  .pill{display:inline-block; background:var(--bg); border:1px solid var(--border); border-radius:999px; padding:4px 12px; font-size:0.85rem; color:var(--muted); margin:3px 6px 3px 0;}
+  a{color:var(--accent);}
+  .langs{font-size:0.9rem; margin-bottom:22px; color:var(--muted);}
+  .langs a{color:var(--muted); margin-right:4px; text-decoration:none; padding:6px 2px;}
+  .langs a.active{color:var(--accent); font-weight:700;}
+  nav.more{margin-top:40px; padding-top:18px; border-top:1px solid var(--border); display:flex; flex-wrap:wrap; gap:10px;}
+  a.btn{display:inline-block; padding:10px 18px; border-radius:999px; border:1px solid var(--border); background:var(--card); color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem;}
+  a.btn:hover{border-color:var(--accent); color:var(--accent);}
+  footer{margin-top:22px; font-size:0.85rem; color:var(--muted);}
+  .home{text-align:center; max-width:460px; padding-top:72px;}
+  .home .logo{width:76px; height:76px; border-radius:22px; font-size:2.2rem; margin:0 auto 18px;}
+  .home h1{font-size:1.7rem; margin:0 0 8px;}
+  .home nav.more{justify-content:center; border-top:0; padding-top:0; margin-top:26px;}
+  .home .langs{margin:22px 0 0;}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="logo" aria-hidden="true">T</div>
+<div><strong>Tomi</strong><div class="updated">Delete my data — Last updated: December 23, 2026</div></div>
+</header>
+<div class="langs"><a href="delete.html">PT</a> · <a class="active" href="delete-en.html">EN</a></div>
+<p>Tomi's data stays with you: on your iPhone<!-- ICLOUD:start --> and, if iCloud is on, in your own iCloud<!-- ICLOUD:end -->. We store nothing, so there is no account of ours to delete. To erase everything, follow the steps below, in this order. Names in the app are written as they appear (in Portuguese).</p>
+
+<!-- ICLOUD:start -->
+<h1>1. Erase the iCloud copy</h1>
+<p><strong>From Tomi</strong> (with the app open):</p>
+<ol>
+<li>Open Tomi and tap <strong>Ajustes</strong>.</li>
+<li>On the <strong>Cópia no iCloud</strong> row, tap <strong>Ver</strong>.</li>
+<li>Turn off <strong>Guardar no iCloud</strong>.</li>
+<li>Tap <strong>Parar e apagar a cópia do iCloud</strong>.</li>
+</ol>
+<p><strong>From iPhone Settings</strong> (also works when Tomi is closed for lack of a subscription):</p>
+<ol>
+<li>Open iPhone <strong>Settings</strong> and tap <strong>your name</strong>.</li>
+<li>Tap <strong>iCloud</strong>, then <strong>Manage Account Storage</strong> (in some versions, “Storage”).</li>
+<li>Tap <strong>Tomi</strong>, then <strong>Delete Data from iCloud</strong>.</li>
+</ol>
+<p>If you use Tomi on more than one iPhone with the same Apple Account, there is only one copy: erasing it removes it for all of them.</p>
+<!-- ICLOUD:end -->
+
+<h1>2. Cancel the subscription</h1>
+<ol>
+<li>Open iPhone <strong>Settings</strong> and tap <strong>your name</strong>.</li>
+<li>Tap <strong>Subscriptions</strong>.</li>
+<li>Tap <strong>Tomi</strong>, then <strong>Cancel Subscription</strong> (during the 3 free days, “Cancel Free Trial”).</li>
+</ol>
+<p><strong>Deleting the app does not cancel the subscription.</strong> Without this step you keep being charged.</p>
+
+<h1>3. Delete the app</h1>
+<ol>
+<li>On the iPhone Home Screen, touch and hold the Tomi icon.</li>
+<li>Tap <strong>Remove App</strong>, then <strong>Delete App</strong>.</li>
+</ol>
+<p>This erases from the phone the medicines, history and prescriptions kept in Tomi.</p>
+
+<h1>E-mails</h1>
+<p>If you wrote to us and want the e-mail deleted, ask at <a href="mailto:lima.angelica@outlook.com">lima.angelica@outlook.com</a>.</p>
+<nav class="more"><a class="btn" href="index-en.html">Home</a><a class="btn" href="support-en.html">Support</a><a class="btn" href="privacy-en.html">Privacy</a><a class="btn" href="terms-en.html">Terms of use</a></nav>
+<footer>© 2026 Angelica Lima · <a href="mailto:lima.angelica@outlook.com">lima.angelica@outlook.com</a></footer>
+</div>
+</body>
+</html>

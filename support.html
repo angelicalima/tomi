@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajuda — Tomi</title>
+<style>
+  :root{ --bg:#FAF4ED; --card:#FFFDFA; --text:#1D2B28; --muted:#46554F; --accent:#1F6046; --border:#ECE5DA; --on:#FFFFFF; }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#141A18; --card:#1C2421; --text:#EEF2EE; --muted:#B7C2BB; --accent:#8FCFAE; --border:#2B3632; --on:#10231A; }
+  }
+  *{box-sizing:border-box}
+  body{ margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.6; }
+  .wrap{max-width:760px; margin:0 auto; padding:40px 20px 72px;}
+  header{display:flex; align-items:center; gap:12px; margin-bottom:8px;}
+  .logo{width:40px; height:40px; border-radius:12px; background:var(--accent); color:var(--on); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:1.25rem; flex:none;}
+  h1{font-size:1.45rem; margin:30px 0 8px;}
+  h2{font-size:1.1rem; margin:26px 0 8px;}
+  p,li{color:var(--muted); font-size:1rem;}
+  li{margin:4px 0;}
+  strong{color:var(--text);}
+  .updated{color:var(--muted); font-size:0.88rem; margin-top:2px;}
+  .card{background:var(--card); border:1px solid var(--border); border-radius:16px; padding:16px 18px; margin:18px 0;}
+  .pill{display:inline-block; background:var(--bg); border:1px solid var(--border); border-radius:999px; padding:4px 12px; font-size:0.85rem; color:var(--muted); margin:3px 6px 3px 0;}
+  a{color:var(--accent);}
+  .langs{font-size:0.9rem; margin-bottom:22px; color:var(--muted);}
+  .langs a{color:var(--muted); margin-right:4px; text-decoration:none; padding:6px 2px;}
+  .langs a.active{color:var(--accent); font-weight:700;}
+  nav.more{margin-top:40px; padding-top:18px; border-top:1px solid var(--border); display:flex; flex-wrap:wrap; gap:10px;}
+  a.btn{display:inline-block; padding:10px 18px; border-radius:999px; border:1px solid var(--border); background:var(--card); color:var(--text); text-decoration:none; font-weight:600; font-size:0.95rem;}
+  a.btn:hover{border-color:var(--accent); color:var(--accent);}
+  footer{margin-top:22px; font-size:0.85rem; color:var(--muted);}
+  .home{text-align:center; max-width:460px; padding-top:72px;}
+  .home .logo{width:76px; height:76px; border-radius:22px; font-size:2.2rem; margin:0 auto 18px;}
+  .home h1{font-size:1.7rem; margin:0 0 8px;}
+  .home nav.more{justify-content:center; border-top:0; padding-top:0; margin-top:26px;}
+  .home .langs{margin:22px 0 0;}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="logo" aria-hidden="true">T</div>
+<div><strong>Tomi</strong><div class="updated">Ajuda — Última atualização: 23 de dezembro de 2026</div></div>
+</header>
+<div class="langs"><a class="active" href="support.html">PT</a> · <a href="support-en.html">EN</a></div>
+<div class="card"><strong>Fale com a gente:</strong> <a href="mailto:lima.angelica@outlook.com">lima.angelica@outlook.com</a></div>
+
+<h2>O lembrete não apareceu</h2>
+<p>Abra os Ajustes do Tomi e veja “Lembretes do iPhone”. Se estiver “Desligados”, toque em “Abrir” e ligue as notificações. Com o celular no silencioso, o lembrete aparece, mas não faz som.</p>
+
+<h2>Anotei errado</h2>
+<p>Abra o Histórico, toque na linha e corrija.</p>
+
+<!-- ICLOUD:inicio -->
+<h2>Troquei de iPhone</h2>
+<p>Com o iCloud ligado no celular antigo e no novo, o Tomi traz tudo de volta sozinho ao abrir. Depois, confira os horários e ligue os lembretes.</p>
+<!-- ICLOUD:fim -->
+
+<h2>Assinatura</h2>
+<ul>
+<li><strong>Ver a data da cobrança ou cancelar:</strong> Ajustes do iPhone, toque no seu nome, Assinaturas.</li>
+<li><strong>Já assinei e o Tomi pede de novo:</strong> toque em “Restaurar compras”, com o iPhone na mesma conta da Apple usada na compra.</li>
+<li><strong>Reembolso:</strong> é pedido à Apple, em reportaproblem.apple.com.</li>
+<li><strong>Sem assinatura:</strong> o Tomi fica fechado e os lembretes param. Seus remédios, o histórico e as receitas continuam guardados e voltam quando você assina de novo.</li>
+</ul>
+
+<h2>Apagar meus dados</h2>
+<p>Veja o passo a passo em <a href="delete.html">Apagar meus dados</a>.</p>
+
+<h2>Importante</h2>
+<p>O Tomi não substitui médico nem farmacêutico. Em emergência, ligue <strong>192</strong>. Tomou remédio a mais? Disque-Intoxicação: <strong>0800 722 6001</strong>.</p>
+<nav class="more"><a class="btn" href="index.html">Início</a><a class="btn" href="privacy.html">Privacidade</a><a class="btn" href="terms.html">Termos de uso</a><a class="btn" href="delete.html">Apagar meus dados</a></nav>
+<footer>© 2026 Angelica Lima · <a href="mailto:lima.angelica@outlook.com">lima.angelica@outlook.com</a></footer>
+</div>
+</body>
+</html>
